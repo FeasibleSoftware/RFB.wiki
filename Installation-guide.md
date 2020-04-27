@@ -1,4 +1,3 @@
-# Installation guide
 To install the package you will need python 3.0+ installation as well as github account.
 This package is an intellectual property of [Skoltech](https://www.skoltech.ru/en/) and is stored in a private github repository. So, if you would like to test or develop this package, please contact any of the following persons (to be granted access to the repo):
 
