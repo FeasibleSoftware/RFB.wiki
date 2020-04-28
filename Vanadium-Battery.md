@@ -1,3 +1,5 @@
+Work in progress.
+
 Vanadium Redox Flow Battery[(Wiki)](https://en.wikipedia.org/wiki/Vanadium_redox_battery) is the type of battery currently implemented in the package.
 
 # 1. Battery physical model.
@@ -47,27 +49,46 @@ Battery objects are currently stored in .xlsx files. You can find example [here]
 
 | Parameter        | Description          
 | :------------- |:-------------|
-|||
-|||
-|||
-|||
+| K2, K3 | Partitioning coefficients for V(2+), V(3+) K(i)=C_Vi(membrane)/C_Vi(cell)|
+| K4, K5| Partitioning coefficients for V(4+), V(5+) K(i)=C_Vi(membrane)/C_Vi(cell)|
+| D2, D3, D4, D5| Membrane diffusion coefficients|
+| lambda | water content coefficient * |
+| ksi | water electro-osmotic coefficient *|
+| conductivity | membrane conductivity coefficient *|
+| porosity | membrane permeability coefficient *|
+| dm | membrane width|
+
+* Look [here](https://drive.google.com/file/d/1f_IhPYJetKKrhdZsAJ1-x1Syqnl7gaov/view?usp=sharing) for more information.
 
 ## Stack
 
 | Parameter        | Description          
 | :------------- |:-------------|
+| Ncells | number of cells in a stack |
 
 ## Load
 
 | Parameter        | Description          
 | :------------- |:-------------|
+| I | Electrical current |
 
 ## Electrolyte
 
 | Parameter        | Description          
 | :------------- |:-------------|
+| C_b | Maximal initial vanadium concentration *|
+| C_H | H(+) ions concentration |
+| Cf | fixed sites molar concentration *|
+| Val_V2| Valence of V(2+) ion|
+| Val_V3| Valence of V(3+) ion|
+| Val_V4| Valence of V(4+) ion|
+| Val_V5| Valence of V(5+) ion|
+
+* Look [here](https://drive.google.com/file/d/1f_IhPYJetKKrhdZsAJ1-x1Syqnl7gaov/view?usp=sharing) for more information.
 
 ## Hydraulics
 
 | Parameter        | Description          
 | :------------- |:-------------|
+| Q | Electrolyte flow through the half-cell|
+| A_channel| Surface area of the cell orthogonal to electrolyte flow|
