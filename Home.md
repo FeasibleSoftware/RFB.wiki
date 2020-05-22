@@ -16,7 +16,7 @@ Commenced on 27.04.2020
 You can find open-source experimental data [here](https://drive.google.com/drive/u/0/folders/1aTyzwxvd5OKPrIecrmxoCd3Mx5_QOVwN) or in our [github](https://github.com/SoulDancer27/RFB-modeling) repository. It contains two data sets for different States of Charge (10% and 50%) and three electrolyte flows (10, 50, 80rpm*). 
 1rpm = 1ml/min
 
-Each experiment represents I (current) and U (voltage) as a function of time and contains approximately 7*10<sup>4</sup> points. It's the data on polarization curve experiment. In short, it represents the dependency of the stationary state U as a function of system load current I. You can read theory in details in this [article] (https://drive.google.com/drive/u/0/folders/1aTyzwxvd5OKPrIecrmxoCd3Mx5_QOVwN).
+Each experiment represents I (current) and U (voltage) as a function of time and contains approximately 7*10<sup>4</sup> points. It's the data on polarization curve experiment. In short, it represents the dependency of the stationary state U as a function of system load current I. You can read theory in details in this [article](https://drive.google.com/drive/u/0/folders/1aTyzwxvd5OKPrIecrmxoCd3Mx5_QOVwN).
 
 It can be processed with no difficulty. To read and plot the data:
 ```
