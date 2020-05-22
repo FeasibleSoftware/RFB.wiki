@@ -106,7 +106,9 @@ plt.show()
 ```
 <div>
 <img src='https://github.com/FeasibleSoftware/RFB/blob/master/Resources/I(t).png' alt = '' width='30%'/>
-<img src='https://github.com/FeasibleSoftware/RFB/blob/master/Resources/U(t).png' alt = '' width='30%/>
 <img src='https://github.com/FeasibleSoftware/RFB/blob/master/Resources/C(t).png' alt = '' width='30%'/>
+<img src='https://github.com/FeasibleSoftware/RFB/blob/master/Resources/U(t).png' alt = '' width='30%/>
 </div>
+
+Various loads and constraints can be used. Battery performance over time can also be examined and capacity decrease monitored.
 
