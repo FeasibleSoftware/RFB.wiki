@@ -11,7 +11,6 @@
 # Examples
 
 ## 1. Processing experimental data.
-Look [here](https://github.com/FeasibleSoftware/RFB/wiki/Experimental-data-&-Polarization-curves) for more information.
 
 You can find open-source experimental data [here](https://drive.google.com/drive/u/0/folders/1aTyzwxvd5OKPrIecrmxoCd3Mx5_QOVwN) or in our [github](https://github.com/SoulDancer27/RFB-modeling) repository. It contains two data sets for different States of Charge (10% and 50%) and three electrolyte flows (10, 50, 80rpm*). 
 1rpm = 1ml/min
@@ -49,9 +48,10 @@ RFB.plot_IU(data[2])
 ```
 <img src='https://github.com/FeasibleSoftware/RFB/blob/master/Resources/IU.png' alt= 'No IU plot here' />
 
+Look [here](https://github.com/FeasibleSoftware/RFB/wiki/Experimental-data-&-Polarization-curves) for more information.
+
 ## 2. Fitting polarization curves.
 
-Look [here](https://github.com/FeasibleSoftware/RFB/wiki/Experimental-data-&-Polarization-curves#polcurve) for more information.
 You can fit polarization curve on the experimental data. Polarization curve represents battery power output for certain conditions U(I, Q), where I- system load in Amperes, Q- electrolyte flow rate. Currently three parametrical model is implemented U(R, <span> &alpha;, &beta; </span>). You can read about theory behind it [here](https://drive.google.com/drive/u/0/folders/1aTyzwxvd5OKPrIecrmxoCd3Mx5_QOVwN).
 ```
 from pathlib import Path
@@ -80,8 +80,9 @@ The fit is not perfect here due to the fact that for this data set not for every
 
 <img src='https://github.com/FeasibleSoftware/RFB/blob/master/Resources/PolCurve2.png' alt='Adjusted PolCurve missing'/>
 
+Look [here](https://github.com/FeasibleSoftware/RFB/wiki/Experimental-data-&-Polarization-curves#polcurve) for more information.
+
 ## 3. Battery dynamics.
-Look [here](https://github.com/FeasibleSoftware/RFB/wiki/Battery-Dynamics) for more examples.
 Theoretical models for Vanadium Battery dynamics are described in this [article](https://drive.google.com/drive/u/0/folders/1aTyzwxvd5OKPrIecrmxoCd3Mx5_QOVwN).
 
 In the package models with Membrane Crossover and thermal effects are implemented. You can learn about battery object implementation [here](https://github.com/FeasibleSoftware/RFB/wiki/Vanadium-Battery).
@@ -116,4 +117,5 @@ plt.show()
 </div>
 
 Various loads and constraints can be used. Battery performance over time can also be examined and capacity decrease monitored.
+Look [here](https://github.com/FeasibleSoftware/RFB/wiki/Battery-Dynamics) for more examples.
 
