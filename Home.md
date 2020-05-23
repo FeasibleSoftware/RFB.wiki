@@ -48,8 +48,8 @@ data = RFB.select_meaningful_data(data, mode='discharge', tolerance=50)
 RFB.plot_IU(data[2])
 ```
 <img src='https://github.com/FeasibleSoftware/RFB/blob/master/Resources/IU.png' alt= 'No IU plot here' />
-## 2. Fitting polarization curves.
 
+## 2. Fitting polarization curves.
 
 Look [here](https://github.com/FeasibleSoftware/RFB/wiki/Experimental-data-&-Polarization-curves#polcurve) for more information.
 You can fit polarization curve on the experimental data. Polarization curve represents battery power output for certain conditions U(I, Q), where I- system load in Amperes, Q- electrolyte flow rate. Currently three parametrical model is implemented U(R, <span> &alpha;, &beta; </span>). You can read about theory behind it [here](https://drive.google.com/drive/u/0/folders/1aTyzwxvd5OKPrIecrmxoCd3Mx5_QOVwN).
