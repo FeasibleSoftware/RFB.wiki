@@ -2,12 +2,54 @@ Work in progress.
 
 Vanadium Redox Flow Battery[(Wiki)](https://en.wikipedia.org/wiki/Vanadium_redox_battery) is the type of battery currently implemented in the package.
 
-# 1. Battery physical model.
+# 1. Initialization
+Currently battery objects are stored in .xlsx files (see below). You need to use BatteryDataXLSX() object to initialize battery object. There are three types different models for batteries implemented VanadiumBattery, VanadiumBattery_water, VanadiumBattery_T. The first one models Vanadium battery with membrane crossover, second - also adds water transfer and the third one accounts for thermal effects. Third battery has differences in structure (3 additional parameters), which you can see below.
+```
+from pathlib import Path
+import RFB
+
+# The simplest way to create battery object
+path = Path.cwd() / 'Battery.xlsx'
+load = RFB.BatteryDataXLSX(path)
+battery = RFB.VanadiumBattery(load)
+
+# For battery model with water transfer
+path = Path.cwd() / 'Battery.xlsx'
+load = RFB.BatteryDataXLSX(path)
+battery = RFB.VanadiumBattery_water(load)
+
+# For non-isothermal battery use the following
+path = Path.cwd() / 'Battery_T.xlsx'
+load = RFB.BatteryDataXLSX(path)
+battery = RFB.VanadiumBattery_T(load)
+```
+
+It is also important to initialize VoltageModel to be able to calculate battery power output.
+You can find theoretical information [here](https://drive.google.com/drive/u/0/folders/1aTyzwxvd5OKPrIecrmxoCd3Mx5_QOVwN).
+You can fit the parameters using experimental data, see [here](https://github.com/FeasibleSoftware/RFB/wiki/Experimental-data-&-Polarization-curves).
+
+Or you can use the following values for some quick estimations x=[0.045, 0.4, 2.3*10**(-3)].
+
+## Battery object initialization
+
+```
+from pathlib import Path
+import RFB
+
+path = Path.cwd() / 'Battery.xlsx'
+load = RFB.BatteryDataXLSX(path)
+battery = RFB.VanadiumBattery(load, x=[0.045, 0.4, 2.3*10**(-3)])
+```
+
+You can find more information on the use of Battery objects [here](https://github.com/FeasibleSoftware/RFB/wiki/Battery-Dynamics).
+You can find detailed information on Dynamical Models implementation in the file Dynamical Models.docx in the main [repo](https://github.com/SoulDancer27/RFB-modeling).
+
+# 2. Battery physical model.
 You can read more about Vanadium Battery model in [this](https://drive.google.com/file/d/1f_IhPYJetKKrhdZsAJ1-x1Syqnl7gaov/view?usp=sharing) article.
 
 You can find description on battery structure and usage examples below.
 
-# 2. Battery structure.
+# 3. Battery structure.
 The following battery structure is implemented.
 
 <img src="https://github.com/FeasibleSoftware/RFB/blob/master/Resources/Battery%20structure.png" alt="Sorry something went wrong" width="600"></img>
