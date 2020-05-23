@@ -1,7 +1,3 @@
-Work in progress.
-
-Commenced on 27.04.2020
-
 ![Version 0.9.1](https://img.shields.io/badge/version-0.9.1_dev-blue.svg)
 [![Python 3.0+](https://img.shields.io/badge/python-3.0+-blue.svg)](https://www.python.org/downloads/release/python-300/)
 
