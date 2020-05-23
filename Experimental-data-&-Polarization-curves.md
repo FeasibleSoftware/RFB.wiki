@@ -184,3 +184,5 @@ result = pol_curve.fit()
 pol_curve.plot()
 ```
 <img src='https://github.com/FeasibleSoftware/RFB/blob/master/Resources/PolCurve.png' alt='Pol_curve image is missing'/>
+
+# (lol-lol)
