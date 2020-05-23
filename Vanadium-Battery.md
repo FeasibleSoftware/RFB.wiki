@@ -1,5 +1,3 @@
-Work in progress.
-
 Vanadium Redox Flow Battery[(Wiki)](https://en.wikipedia.org/wiki/Vanadium_redox_battery) is the type of battery currently implemented in the package.
 
 # 1. Initialization
@@ -135,6 +133,7 @@ Battery objects are currently stored in .xlsx files. You can find example [here]
 | Cp ***| Electrolyte heat capacity |
 
 * Look [here](https://drive.google.com/file/d/1f_IhPYJetKKrhdZsAJ1-x1Syqnl7gaov/view?usp=sharing) for more information.
+
 *** For non-isothermal battery model.
 
 ## Hydraulics
