@@ -76,6 +76,9 @@ Battery objects are currently stored in .xlsx files. You can find example [here]
 | C_V3 | V(3+) ions concentration in the negative half-cell|
 | C_V4 | V(4+) ions concentration in the positive half-cell|
 | C_V5 | V(5+) ions concentration in the positive half-cell|
+| T ***| Cell temperature |
+
+*** - For non-isothermal battery model.
 
 ## Tank
 
@@ -86,6 +89,9 @@ Battery objects are currently stored in .xlsx files. You can find example [here]
 | C_V3 | V(3+) ions concentration in the negative electrolyte tank|
 | C_V4 | V(4+) ions concentration in the positive electrolyte tank|
 | C_V5 | V(5+) ions concentration in the positive electrolyte tank|
+| T ***| Tank temperature |
+
+*** - For non-isothermal battery model.
 
 ## Membrane
 
@@ -125,8 +131,11 @@ Battery objects are currently stored in .xlsx files. You can find example [here]
 | Val_V3| Valence of V(3+) ion|
 | Val_V4| Valence of V(4+) ion|
 | Val_V5| Valence of V(5+) ion|
+| density ***| Electrolyte density |
+| Cp ***| Electrolyte heat capacity |
 
 * Look [here](https://drive.google.com/file/d/1f_IhPYJetKKrhdZsAJ1-x1Syqnl7gaov/view?usp=sharing) for more information.
+*** For non-isothermal battery model.
 
 ## Hydraulics
 
