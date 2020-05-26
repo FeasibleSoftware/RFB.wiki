@@ -1,7 +1,7 @@
 ## This page contains some code examples to get you started.
 
 For the examples on this page to work you need package installed. 
-Check [«Installation guide»](https://github.com/FeasibleSoftware/RFB/wiki/Installation-guide) to learn how to do it.
+Check [Installation guide](https://github.com/FeasibleSoftware/RFB/wiki/Installation-guide) to learn how to do it.
 
 Also you will need files with Battery parameters and experimental data folder. 
 You can find them on [google drive](https://drive.google.com/drive/folders/1aTyzwxvd5OKPrIecrmxoCd3Mx5_QOVwN?usp=sharing).
