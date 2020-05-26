@@ -88,6 +88,7 @@ RFB.plot_IU(data[2])
 <img src='https://github.com/FeasibleSoftware/RFB/blob/master/Resources/IU.png' alt='IU image is missing'/>
 
 <a id='polcurve'/>
+
 # 2. Polarization curve fitting.
 Polarization curve is a well-known method to obtain battery power output for various operation modes. In the package three parametrical model is implemented. You can read about model [here](https://drive.google.com/drive/u/0/folders/1aTyzwxvd5OKPrIecrmxoCd3Mx5_QOVwN). In short it allows to calculate battery voltage as a function of electrolyte flow and external load (I) accounting for concentrational and omic losses.
 
