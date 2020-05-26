@@ -2,7 +2,7 @@ You can find examples on the use of battery objects on this page.
 
 If you want to find out more about flow cells consider the following sources:
 
-* Theoretical framework [>](https://drive.google.com/drive/u/0/folders/1aTyzwxvd5OKPrIecrmxoCd3Mx5_QOVwN)
+* Theoretical framework [>](https://drive.google.com/file/d/1f_IhPYJetKKrhdZsAJ1-x1Syqnl7gaov/view?usp=sharing)
 * Battery structure and initialization [>](https://github.com/FeasibleSoftware/RFB/wiki/Vanadium-Battery)
 * Battery Dynamical Models in the Dynamical Models.docx [>](https://github.com/SoulDancer27/RFB-modeling)
 
