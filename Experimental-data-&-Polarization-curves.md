@@ -1,6 +1,6 @@
 # 1. Experimental data format.
 There is a sample of open-source experimental data [here](https://drive.google.com/drive/u/0/folders/1aTyzwxvd5OKPrIecrmxoCd3Mx5_QOVwN).
-It is a data set on Polarization curve experiment, which is a well-known method to determine flow cell power characteristics. You can read more about it [here](https://drive.google.com/drive/u/0/folders/1aTyzwxvd5OKPrIecrmxoCd3Mx5_QOVwN).
+It is a data set on Polarization curve experiment, which is a well-known method to determine flow cell power characteristics. You can read more about it [here](https://drive.google.com/file/d/1f_IhPYJetKKrhdZsAJ1-x1Syqnl7gaov/view?usp=sharing).
 The data set contains three columns namely 't', 'I', 'U' which are in a standard Matlab .csv export format.
 
 ## 1.1 Data parsing
@@ -90,7 +90,7 @@ RFB.plot_IU(data[2])
 <a id='polcurve'/>
 
 # 2. Polarization curve fitting.
-Polarization curve is a well-known method to obtain battery power output for various operation modes. In the package three parametrical model is implemented. You can read about model [here](https://drive.google.com/drive/u/0/folders/1aTyzwxvd5OKPrIecrmxoCd3Mx5_QOVwN). In short it allows to calculate battery voltage as a function of electrolyte flow and external load (I) accounting for concentrational and omic losses.
+Polarization curve is a well-known method to obtain battery power output for various operation modes. In the package three parametrical model is implemented. You can read about model [here](https://drive.google.com/file/d/1f_IhPYJetKKrhdZsAJ1-x1Syqnl7gaov/view?usp=sharing). In short it allows to calculate battery voltage as a function of electrolyte flow and external load (I) accounting for concentrational and omic losses.
 
 ```
 class PolarizationCurve:
@@ -128,7 +128,7 @@ A list of «summary» dataFrames is passed to the optimizator. In the simplest c
 
 2. Battery
 You need to pass battery object. Due to the fact that battery power output depends on battery structure and parameters.
-You can read more about Battery objects [here](https://github.com/FeasibleSoftware/RFB/wiki/Vanadium-Battery/_edit).
+You can read more about Battery objects [here](https://github.com/FeasibleSoftware/RFB/wiki/Vanadium-Battery).
 
 3. Additional information.
 You need to pass additional parameters to properly set up PolarizationCurve object and fit model parameters.
@@ -140,7 +140,7 @@ PolarizationCurve.metadata:
 u - a vector of length n where n is a number of experimental series(number of files with data)
 C - a matrix of size n*i, where i is the number of ions in the cell (see source code for detailed info)
 ```
-By default all of the C values are determined using starting points of the polarization curve see [here](https://drive.google.com/drive/u/0/folders/1aTyzwxvd5OKPrIecrmxoCd3Mx5_QOVwN). You can unset it by passing use_starting_point = False to the constructor. To set up PolarizationCurve.metadata.u you can use function rpm_to_u() to convert values from ml/min to m/s. See example below.
+By default all of the C values are determined using starting points of the polarization curve see [here](https://drive.google.com/file/d/1f_IhPYJetKKrhdZsAJ1-x1Syqnl7gaov/view?usp=sharing). You can unset it by passing use_starting_point = False to the constructor. To set up PolarizationCurve.metadata.u you can use function rpm_to_u() to convert values from ml/min to m/s. See example below.
 
 ```
 pol_curve = RFB.PolarizationCurve(battery, data, current_unit='mA', use_starting_point = False)
