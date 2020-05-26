@@ -7,7 +7,7 @@ Also you will need files with Battery parameters and experimental data folder.
 You can find them on [google drive](https://drive.google.com/drive/folders/1aTyzwxvd5OKPrIecrmxoCd3Mx5_QOVwN?usp=sharing).
  
 If you chose to clone entire github repository you already have these files. 
-Download file Battery.xlsx and Data folder if you used[Simple installation](https://github.com/FeasibleSoftware/RFB/wiki/Installation-guide#22-simple-way).
+Download file Battery.xlsx and Data folder if you used [Simple installation](https://github.com/FeasibleSoftware/RFB/wiki/Installation-guide#22-simple-way).
 
 So, in case of simple installation your project directory should look like this:
 
