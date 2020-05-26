@@ -54,8 +54,6 @@ The following battery structure is implemented.
 
 Battery objects are currently stored in .xlsx files. You can find example [here](https://drive.google.com/file/d/1FuBagcZRlU2SSwAqRiYZGLaXQKwuUVPf/view?usp=sharing). Or in the repository file Battery.xlsx. Below is the example of Battery.xlsx file with parameter descriptions.
 
-<img src="https://github.com/FeasibleSoftware/RFB/blob/master/Resources/Battery_xlsx.png" alt="Sorry something went wrong" width="600"></img>
-
 ## Electrode
 
 | Parameter        | Description          
