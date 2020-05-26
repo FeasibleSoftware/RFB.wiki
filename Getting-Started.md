@@ -17,8 +17,8 @@ So, in case of simple installation your project directory should look like this:
 ->test.py
 ](https://github.com/FeasibleSoftware/RFB/blob/master/Resources/DirectoryView.png)
 
-Battery.xlsx contains Vanadium Flow Battery parameters. You can read about it [here]().
-And Data folder contains polarization curve [data]().
+Battery.xlsx contains Vanadium Flow Battery parameters. You can read about it [here](https://github.com/FeasibleSoftware/RFB/wiki/Vanadium-Battery).
+And Data folder contains polarization curve [data](https://github.com/FeasibleSoftware/RFB/wiki/Experimental-data-&-Polarization-curves).
 
 ## Examples
 1. Initializing Battery object.
